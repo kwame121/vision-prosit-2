@@ -1,10 +1,63 @@
+# -----------------------------------------------------------------------------
+# Data and model artifacts (large; do not commit)
+# -----------------------------------------------------------------------------
 /data
-/dino_weights
-/checkpoints_sprint2
-.pth
 /ghana_source_videos
+/selfdrivingdataset
+/dino_weights
 /sam2
 /sam_checkpoints
 /checkpoints
+/checkpoints_sprint2
+/outputs
 
-/report
+# Checkpoint and model files (anywhere)
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+env/
+.env
+
+# -----------------------------------------------------------------------------
+# Report: keep .tex and figures, ignore build products
+# -----------------------------------------------------------------------------
+/report/*.pdf
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.fls
+/report/*.fdb_latexmk
+/report/*.synctex.gz
+
+# -----------------------------------------------------------------------------
+# Node (e.g. mermaid-cli)
+# -----------------------------------------------------------------------------
+node_modules/
+
+# -----------------------------------------------------------------------------
+# OS and editors
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# If large files were ALREADY COMMITTED, .gitignore alone does not remove them.
+# Stop tracking and shrink future pushes:
+#   git rm -r --cached data checkpoints_sprint2 outputs 2>nul; git commit -m "Stop tracking large dirs"
+# To remove from history (rewrite commits), use git filter-repo or BFG Repo-Cleaner.
