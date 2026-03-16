@@ -84,17 +84,6 @@ See `sprint3/README.md` for the full Sprint 3 workflow and optional DINO pseudo-
 
 ---
 
-## Report
-
-The LaTeX report is in `report/`. Build the PDF:
-
-```bash
-cd report && pdflatex prosit2_report.tex && pdflatex prosit2_report.tex
-```
-
-Figures, title-page logo, and architecture diagrams are documented in `report/README.md`.
-
----
 
 ## License and reference
 
